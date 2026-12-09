@@ -1,29 +1,39 @@
 # Olá, eu sou Pedro Marini! 👋
 
-Estudante de Ciência da Computação, apaixonado por tecnologia, desenvolvimento de software, automação e segurança da informação.
+**Estudante de Ciência da Computação | Desenvolvimento de software | Automação de processos**
 
-Possuo quase seis anos de experiência corporativa e busco transformar desafios operacionais em soluções tecnológicas.
+Sou estudante do 3º período de Ciência da Computação, com quase seis anos de experiência corporativa. Meu objetivo é unir tecnologia e visão de negócios para resolver problemas reais, automatizar tarefas e desenvolver soluções que melhorem a produtividade.
 
-### 💻 Tecnologias
+## Tecnologias e ferramentas
 
-- JavaScript
-- HTML e CSS
-- Next.js
-- Supabase
-- PostgreSQL
-- Git e GitHub
-- Vercel
-- Integração de APIs
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-### 🚀 Principais projetos
+## Projetos
 
-- **SIAC:** sistema de inteligência e apoio comercial, gestão do conhecimento e automação de atendimento.
-- **Meu Dia:** aplicação de gerenciamento financeiro pessoal.
-- **Movlii:** desenvolvimento de soluções digitais para empresas.
+| Projeto | Descrição |
+| --- | --- |
+| **SIAC** | Sistema de inteligência e apoio comercial, com gestão do conhecimento, integração de informações e automação de atendimento. |
+| **Meu Dia** | Projeto de aplicação para organização financeira pessoal. |
+| **Movlii** | Projeto de desenvolvimento de soluções digitais para empresas. |
+| **[Table Reservation](https://github.com/phmdsgn/table-reservation)** | Projeto de estudos em HTML e CSS para um formulário de reserva de mesas. |
 
-### 📚 Atualmente
+Os projetos privados são apresentados apenas em nível conceitual, sem exposição de código ou informações confidenciais.
 
-- Bacharelado em Ciência da Computação — 3º período.
-- Aprimorando conhecimentos em desenvolvimento de software.
-- Estudando segurança da informação e cibersegurança.
-- Buscando novas oportunidades profissionais em tecnologia.
+## Atualmente
+
+- Bacharelado em Ciência da Computação — UNISUL.
+- Aprimorando conhecimentos em desenvolvimento web, APIs e bancos de dados.
+- Explorando segurança da informação e cibersegurança.
+- Aberto a oportunidades de estágio e posições iniciais em tecnologia.
+
+---
+
+*Tecnologia aplicada a problemas reais.*
