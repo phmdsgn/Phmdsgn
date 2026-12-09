@@ -9,6 +9,8 @@ Sou estudante do 3º período de Ciência da Computação, com quase seis anos d
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -20,12 +22,12 @@ Sou estudante do 3º período de Ciência da Computação, com quase seis anos d
 
 | Projeto | Descrição |
 | --- | --- |
-| **SIAC** | Sistema de inteligência e apoio comercial, com gestão do conhecimento, integração de informações e automação de atendimento. |
-| **Meu Dia** | Projeto de aplicação para organização financeira pessoal. |
-| **Movlii** | Projeto de desenvolvimento de soluções digitais para empresas. |
+| **[SIAC](portfolio/siac.md)** | Sistema de inteligência e apoio comercial, com gestão do conhecimento, integração de informações e automação de atendimento. |
+| **[Meu Dia](portfolio/meu-dia.md)** | Projeto de aplicação para organização financeira pessoal. |
+| **[Movlii](portfolio/movlii.md)** | Plataforma de interações digitais para negócios locais com NFC e QR Code. |
 | **[Table Reservation](https://github.com/phmdsgn/table-reservation)** | Projeto de estudos em HTML e CSS para um formulário de reserva de mesas. |
 
-Os projetos privados são apresentados apenas em nível conceitual, sem exposição de código ou informações confidenciais.
+Clique nos projetos para conhecer o contexto, as funcionalidades, as tecnologias e os aprendizados. Os três estudos de caso preservam o código privado e informações confidenciais.
 
 ## Atualmente
 
