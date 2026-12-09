@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá, eu sou Pedro Marini! 👋
 
-<!--
-**phmdsgn/Phmdsgn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação, apaixonado por tecnologia, desenvolvimento de software, automação e segurança da informação.
 
-Here are some ideas to get you started:
+Possuo quase seis anos de experiência corporativa e busco transformar desafios operacionais em soluções tecnológicas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tecnologias
+
+- JavaScript
+- HTML e CSS
+- Next.js
+- Supabase
+- PostgreSQL
+- Git e GitHub
+- Vercel
+- Integração de APIs
+
+### 🚀 Principais projetos
+
+- **SIAC:** sistema de inteligência e apoio comercial, gestão do conhecimento e automação de atendimento.
+- **Meu Dia:** aplicação de gerenciamento financeiro pessoal.
+- **Movlii:** desenvolvimento de soluções digitais para empresas.
+
+### 📚 Atualmente
+
+- Bacharelado em Ciência da Computação — 3º período.
+- Aprimorando conhecimentos em desenvolvimento de software.
+- Estudando segurança da informação e cibersegurança.
+- Buscando novas oportunidades profissionais em tecnologia.
